@@ -70,6 +70,7 @@
         "docker-cli": "docker-ce-cli",
         "eclipse-2": "eclipse",
         "editor-lumi": "lumi",
+		"fiji-microscopio-color": "microscope-viewer-imagej", 
         "freecad-2": "freecad",
         "ganttproject-2": "ganttproject",
         "gdevelop-v5-6-257": "gdevelop",
